@@ -13,7 +13,7 @@ Cada programa continua independente; o Toolkit só abre cada um em uma janela pr
 Abra o PowerShell e rode:
 
 ```powershell
-irm https://raw.githubusercontent.com/theamerico-hub/toolkit/main/toolkit.ps1 | iex
+irm https://raw.githubusercontent.com/theamerico-hub/Toolkit/main/toolkit.ps1 | iex
 ```
 
 Se não estiver como administrador, o Toolkit se reabre sozinho com elevação.

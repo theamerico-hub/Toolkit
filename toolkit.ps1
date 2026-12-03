@@ -4,14 +4,14 @@
 #  Feito por Danilo Américo
 #
 #  Uso:
-#  irm https://raw.githubusercontent.com/theamerico-hub/toolkit/main/toolkit.ps1 | iex
+#  irm https://raw.githubusercontent.com/theamerico-hub/Toolkit/main/toolkit.ps1 | iex
 # ==========================================================
 
 & {
 
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$ToolkitUrl = 'https://raw.githubusercontent.com/theamerico-hub/toolkit/main/toolkit.ps1'
+$ToolkitUrl = 'https://raw.githubusercontent.com/theamerico-hub/Toolkit/main/toolkit.ps1'
 
 # ----------------------------------------------------------
 #  FERRAMENTAS
